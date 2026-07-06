@@ -1,0 +1,2 @@
+BOOK,S001,Toán 10,Nguyễn Văn A,3
+REFERENCE,T001,Từ điển Anh-Việt,NXB Giáo dục,1
